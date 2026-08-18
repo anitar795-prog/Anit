@@ -1,0 +1,7 @@
+{
+  "name": "Velvet & Varnish",
+  "description": "Luxury Nail Salon & Studio with booking management, interactive gallery, 3D visualizer, master artists, and AI nail art look generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
